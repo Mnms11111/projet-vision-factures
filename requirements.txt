@@ -1,6 +1,7 @@
 numpy
 pandas
 scikit-image
-opencv
+opencv-python
 pillow
 pytesseract
+matplotlib
