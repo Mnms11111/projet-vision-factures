@@ -1,0 +1,14 @@
+[theme]
+primaryColor = "#0F4290"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5FA"
+textColor = "#1A1A1A"
+font = "sans serif"
+
+[client]
+# pas de menu développeur ni de détail d'erreur dans l'interface
+toolbarMode = "viewer"
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false

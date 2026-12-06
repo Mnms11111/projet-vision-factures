@@ -53,3 +53,16 @@ Lancer les notebooks dans l'ordre, de 01 à 04. Le notebook 03 relit l'image enr
 - Sur 41 photos du sujet, la chaîne de l'énoncé ne trouve un montant que pour 1 reçu: sur ces photos cadrées serrées, le contour retenu n'est presque jamais le bord du reçu. En lisant l'image entière quand le contour n'est pas plausible, 34 reçus donnent un montant.
 
 - Sur les 30 reçus SROIE, le total est juste à 0,01 près pour 10 reçus, soit 33,3 %. Parmi les 20 erreurs, 7 viennent de la règle du plus grand montant (le bon total avait été lu), 9 de la lecture et 4 reçus ne donnent aucun montant.
+
+## Démo (soutenance de mi-parcours)
+
+Le dossier `demo/` contient une interface Streamlit qui montre les limites des solutions existantes, puis notre chaîne en direct sur nos reçus. Depuis la racine du projet:
+
+```
+streamlit run demo/app.py
+```
+
+- `app.py`: l'interface;
+- `chaine.py`: la chaîne du notebook 04, reprise telle quelle;
+- `donut_sroie.py`: Donut utilisé sans réentraînement sur les 30 reçus SROIE, lancé une seule fois. Il demande `pip install torch transformers sentencepiece protobuf`, et ses réponses sont enregistrées dans `resultats_donut.json`, que l'interface relit.
+

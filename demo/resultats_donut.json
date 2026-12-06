@@ -1,0 +1,1583 @@
+{
+  "X51005230605.jpg": {
+    "total": 0.28,
+    "champs": {
+      "menu": [
+        {
+          "nm": "DETRON BKT LANJAN SB",
+          "unitprice": "8757",
+          "cnt": "Co No:",
+          "price": "001083069-M"
+        },
+        {
+          "nm": "KM 458.4 BKT LANJAN UTARA,",
+          "unitprice": "4780",
+          "cnt": {
+            "unitprice": "ID No: 001210736640"
+          },
+          "price": "TAS INVOICE NO: 19729058"
+        },
+        {
+          "nm": "POS: 1",
+          "unitprice": "129077",
+          "cnt": "1",
+          "price": "Babu"
+        },
+        {
+          "nm": "Store No.:",
+          "cnt": "2",
+          "price": "1.90"
+        },
+        {
+          "nm": "sandwich vanill",
+          "unitprice": "0.28",
+          "cnt": {
+            "unitprice": "4.90"
+          },
+          "price": "0.28"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "5.00",
+        "discount_price": "0.10",
+        "tax_price": "0.28"
+      },
+      "total": {
+        "total_price": {
+          "unitprice": "0.28",
+          "cnt": "4.62",
+          "price": "0.28",
+          "sub_total": {
+            "subtotal_price": "6.00%"
+          }
+        },
+        "creditcardprice": "3000"
+      }
+    }
+  },
+  "X51005301666.jpg": {
+    "total": 278.8,
+    "champs": {
+      "menu": [
+        {
+          "nm": "LIGHTROOM GALLERY SDN BHD"
+        },
+        {
+          "nm": "No. 28. TALAN ASTANA",
+          "price": "1G,"
+        },
+        {
+          "nm": "BANDAK BUKIT RAJA,",
+          "price": "41050"
+        },
+        {
+          "nm": "KLANG SELANGOK D.E. MACLAYSTA"
+        },
+        {
+          "nm": "ROC No.: (107825-A)"
+        },
+        {
+          "nm": {
+            "cnt": "Tel:03-3362",
+            "discountprice": "4395",
+            "price": "4395"
+          }
+        },
+        {
+          "nm": "Cashier: ANGELIA Cover :",
+          "price": "1"
+        },
+        {
+          "nm": "Bill Date : 2011/2017",
+          "price": ":"
+        },
+        {
+          "nm": "Bill Start: 20/11/2017",
+          "cnt": "Nane",
+          "discountprice": "Address Academia 012-6369400",
+          "price": "SR"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "363",
+        "discount_price": "5.43)=RM 90.57",
+        "service_price": [
+          "SR",
+          "<s_nm> YT51129"
+        ],
+        "tax_price": [
+          {
+            "nm": "SR"
+          },
+          {
+            "nm": "SR",
+            "discountprice": [
+              {
+                "nm": "RM 45.29 UN (",
+                "cnt": "2",
+                "price": "16.79"
+              },
+              {
+                "nm": "YTS82863"
+              }
+            ],
+            "price": "0"
+          },
+          {
+            "cnt": "1",
+            "discountprice": "0.00",
+            "price": "RM 263.02",
+            "subtotal_price": "RM 256.02",
+            "discount_price": "0.20",
+            "service_price": "0.00"
+          }
+        ],
+        "etc": "RM RM 278.80"
+      },
+      "total": {
+        "total_price": "278.80",
+        "creditcardprice": "278.80",
+        "menuqty_cnt": "4"
+      }
+    }
+  },
+  "X51005337867.jpg": {
+    "total": 0.0,
+    "champs": {
+      "menu": [
+        {
+          "nm": "OLDTOWN WHITE COFFEE",
+          "unitprice": "696-9)",
+          "cnt": {},
+          "price": "6716269-9)"
+        },
+        {
+          "nm": "COUNTER3",
+          "unitprice": "2009",
+          "cnt": "4",
+          "price": "LIZA"
+        },
+        {
+          "nm": "Check:37617",
+          "cnt": "22",
+          "price": "22"
+        },
+        {
+          "nm": "Table: 5 /",
+          "cnt": "1",
+          "price": "13.87 S"
+        },
+        {
+          "nm": "ST30",
+          "cnt": "1",
+          "price": "S"
+        },
+        {
+          "nm": "TF2 (H) Teh Tarik",
+          "cnt": "1",
+          "price": "S"
+        },
+        {
+          "nm": "HSA",
+          "cnt": "1",
+          "price": "12.07 S"
+        },
+        {
+          "nm": "TF7 (C) Lemon T",
+          "cnt": "1",
+          "price": "S"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "25.94",
+        "service_price": "2.59",
+        "tax_price": "1.71",
+        "etc": "30.24"
+      },
+      "total": {
+        "total_price": "0.00",
+        "changeprice": "0.00",
+        "creditcardprice": "28 02:1.50",
+        "sub_total": {
+          "subtotal_price": {
+            "price": "0.00"
+          },
+          "discount_price": "0.00",
+          "service_price": "28.53",
+          "tax_price": "0.00",
+          "etc": "1.71"
+        }
+      }
+    }
+  },
+  "X51005361906.jpg": {
+    "total": null,
+    "champs": [
+      {
+        "nm": "TED HENG STATIONERYK B BOOKS",
+        "price": "27012018"
+      }
+    ]
+  },
+  "X51005361908.jpg": {
+    "total": 127.2,
+    "champs": {
+      "menu": [
+        {
+          "nm": [
+            "TED HENG STATUNERYA B BOOKS (050)&Stay)幟",
+            "<s_nm> NO. S. JAMBERGA, BEGAN SEASON BEACH SEASON TOTAL SPORTS HEGALITY HALI GRETTE N.C. 00069Y S3664"
+          ],
+          "num": "Roceip No. CS1803/28617",
+          "price": "15/03/2016"
+        },
+        {
+          "nm": "TIEM QTY U.P DISC'S Atomount (RM)",
+          "num": {
+            "nm": "-ARTUNE 70"
+          },
+          "price": "120.00"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "120.00",
+        "discount_price": "0.00"
+      },
+      "total": {
+        "total_price": "127.20",
+        "cashprice": "127.20",
+        "changeprice": "0.00",
+        "creditcardprice": "120,000",
+        "menuqty_cnt": "6.00"
+      }
+    }
+  },
+  "X51005568889.jpg": {
+    "total": 19.6,
+    "champs": {
+      "menu": [
+        {
+          "nm": "HON HWA HARDWARE TRADING Company Reg. No.: 001055194X"
+        },
+        {
+          "nm": "NO 37, JALAN MANIS 7. TAMAN SEGAR,",
+          "price": "2672"
+        },
+        {
+          "nm": {
+            "price": "CAPS ISBNVOICE"
+          },
+          "price": "9:35:48 AM"
+        },
+        {
+          "nm": "Cashier : cash3 -",
+          "price": "Total(RM),"
+        },
+        {
+          "nm": "1.38 3/4\" ALUMINUM ROD",
+          "unitprice": "5.80",
+          "cnt": "1.38"
+        },
+        {
+          "nm": "Type:",
+          "num": "1.38",
+          "price": "19.60"
+        },
+        {
+          "nm": "Discount:",
+          "num": "0.00",
+          "price": "0.00"
+        },
+        {
+          "nm": "Rounding Adj",
+          "num": "19.60",
+          "price": "0.00"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "19.60",
+        "discount_price": "19.60",
+        "service_price": "19.60",
+        "tax_price": "19.60",
+        "etc": "GST"
+      },
+      "total": {
+        "total_price": "19.60",
+        "total_etc": "19.60",
+        "emoneyprice": "8.49",
+        "menuqty_cnt": "! & Please come again !!"
+      }
+    }
+  },
+  "X51005568894.jpg": {
+    "total": 51.65,
+    "champs": {
+      "menu": [
+        {
+          "nm": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+          "cnt": [
+            {
+              "nm": "GST REG: 000565805056"
+            },
+            {
+              "nm": "GST REG: 000565805056",
+              "price": "(1070687-M)"
+            },
+            {
+              "nm": "Date : 17/01/01在這27 PM",
+              "price": "RM"
+            },
+            {
+              "nm": {
+                "price": "14.60 SR"
+              },
+              "num": "PP - 16x2 0.04mm",
+              "price": "14.60 SR"
+            },
+            {
+              "nm": "100 PKT",
+              "unitprice": "8,000"
+            }
+          ],
+          "price": "8.00 NRK"
+        },
+        {
+          "nm": "100 PCS",
+          "unitprice": "0,8000",
+          "cnt": {
+            "unitprice": "0,8000"
+          },
+          "price": "0.80"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "44.00",
+        "tax_price": "2.64",
+        "etc": [
+          "0.01",
+          "46.65"
+        ]
+      },
+      "total": {
+        "total_price": "51.65",
+        "cashprice": "5.00",
+        "changeprice": "2.64",
+        "creditcardprice": "44.00",
+        "menuqty_cnt": "2.64"
+      }
+    }
+  },
+  "X51005605287.jpg": {
+    "total": 37.75,
+    "champs": {
+      "menu": [
+        {
+          "nm": "AEON CO. (M) BHD (126926-H)",
+          "cnt": {
+            "nm": "CHERAS, GST ID : 002017394688"
+          },
+          "price": "6.65SR"
+        },
+        {
+          "nm": "MON-SUN: 1000 FLOOR C",
+          "unitprice": "000001101575",
+          "cnt": "1x",
+          "price": "5.60SR"
+        },
+        {
+          "nm": "CIF REGULAR 50",
+          "unitprice": "50",
+          "cnt": "1x",
+          "price": "12.25"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "12.25"
+      },
+      "total": {
+        "total_price": "37.75",
+        "total_etc": "0.70",
+        "changeprice": "0060035",
+        "creditcardprice": "3009 006"
+      }
+    }
+  },
+  "X51005663300.jpg": {
+    "total": 6.6,
+    "champs": {
+      "menu": [
+        {
+          "nm": "LIM SENG THO HARDWARE TRADING",
+          "unitprice": "200",
+          "cnt": "3",
+          "price": "Village."
+        },
+        {
+          "unitprice": "03-6258 7191",
+          "cnt": "3",
+          "price": "61-T)"
+        },
+        {
+          "nm": "Tel & Fax No :",
+          "unitprice": "001269075968",
+          "cnt": "3",
+          "price": "7191"
+        },
+        {
+          "nm": "Compan, Reg No (00223 1061-T)",
+          "unitprice": "02/02/08 10:06",
+          "cnt": "3",
+          "price": "RM"
+        },
+        {
+          "nm": "Lastriezen #",
+          "unitprice": "RM",
+          "price": "10:06"
+        },
+        {
+          "nm": "BEG GUNI",
+          "unitprice": "0 70",
+          "cnt": "x",
+          "price": "7.00"
+        },
+        {
+          "nm": "Subtotal :",
+          "unitprice": "7.00",
+          "cnt": "7.000",
+          "price": "7.00"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "7 00",
+        "discount_price": "0.00",
+        "service_price": "6.60",
+        "tax_price": "6.60",
+        "etc": [
+          "7.00",
+          "700",
+          "0.00"
+        ]
+      },
+      "total": {
+        "total_price": "6.60",
+        "creditcardprice": "0 40"
+      }
+    }
+  },
+  "X51005677327.jpg": {
+    "total": 36.04,
+    "champs": {
+      "menu": [
+        {
+          "nm": "SYARIKAT PERNIAGAAN GIN KEE (81109-A)"
+        },
+        {
+          "nm": "NO 290. JALAN AIR PANAS. SETAPAK.",
+          "price": "GST ID: 000750673920"
+        },
+        {
+          "nm": "SIMPLIFIED TAX INVOICE",
+          "price": "01/02/2018"
+        },
+        {
+          "num": "Ref.:",
+          "price": {
+            "num": "2430",
+            "unitprice": "18.02",
+            "cnt": "2"
+          }
+        },
+        {
+          "nm": "CEMENT (50KG)",
+          "price": "36.04"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "34.00",
+        "discount_price": "0.00"
+      },
+      "total": {
+        "total_price": "36.04",
+        "cashprice": "36.04",
+        "changeprice": "2.04",
+        "creditcardprice": "0.00",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  "X51005724623.jpg": {
+    "total": null,
+    "champs": [
+      {
+        "menu": [
+          {
+            "nm": "KEDA DAN YEW Ch JAN",
+            "unitprice": "853",
+            "cnt": "185 K)",
+            "price": {
+              "nm": "LO..76 JAI AN BANTING",
+              "cnt": "TEL :"
+            }
+          },
+          {
+            "nm": "GST ID: 000781500416"
+          }
+        ],
+        "subtotal_price": "36 JAYA TRANSPORT",
+        "discount_price": "0 1",
+        "nm": "TAMAN DESA 43,000"
+      },
+      {
+        "nm": "TAMAN DESA 43,000"
+      },
+      {
+        "nm": "DENGK'I SELANGOR",
+        "unitprice": "01-",
+        "cnt": ",",
+        "discountprice": "14.58.00",
+        "price": "0803/2018"
+      },
+      {
+        "nm": "USER",
+        "cnt": "1",
+        "price": "1,4,90"
+      },
+      {
+        "nm": "Item",
+        "unitprice": "68.90",
+        "cnt": "2",
+        "price": "137.80"
+      },
+      {
+        "nm": "S/Price S/Price",
+        "unitprice": "312.70",
+        "cnt": "12",
+        "price": "312.70"
+      }
+    ]
+  },
+  "X51005746203.jpg": {
+    "total": null,
+    "champs": [
+      {
+        "menu": [
+          {
+            "nm": "SUPER SEVEN CACH & CARRY SON BHO",
+            "num": {
+              "nm": "Surgau Bulloh Suksyn U3 Shah Alam. 40150"
+            },
+            "price": "03-76590864"
+          },
+          {
+            "price": "GST ID : 000639086"
+          }
+        ],
+        "subtotal_price": "09:23:06",
+        "num": "Customer : [7785374]",
+        "price": {
+          "num": "40212",
+          "unitprice": {
+            "discountprice": "49.42",
+            "nm": "TENDERLOIN * 1"
+          },
+          "cnt": "031",
+          "discountprice": "43.90"
+        }
+      },
+      {
+        "nm": "DSI TENDERLOIN * 1",
+        "num": "40240",
+        "price": "43.90 R"
+      },
+      {
+        "nm": "D31 TenDERLION * 1",
+        "num": "40240",
+        "price": "43.90 R"
+      },
+      {
+        "nm": "DAI",
+        "num": "40240",
+        "price": "43.90 R"
+      },
+      {
+        "nm": "DAI",
+        "num": "40240",
+        "price": {
+          "num": "40240",
+          "unitprice": "49.66",
+          "cnt": "1"
+        }
+      },
+      {
+        "nm": "BUTTERCU LUKUY SPREAD",
+        "num": "@88001099555"
+      },
+      {
+        "nm": "BUTTERCUY LURY SPREAD 500G",
+        "num": "80881001995552",
+        "price": "9.90"
+      },
+      {
+        "num": "100,9552",
+        "price": {
+          "num": "RM408.45"
+        }
+      },
+      {
+        "nm": "Net",
+        "num": "RM408.45"
+      },
+      {
+        "price": "0.00"
+      },
+      {
+        "nm": "SR (6%)",
+        "num": "29.953",
+        "price": "12.57"
+      },
+      {
+        "nm": "PLEASE VERIFY YOUR RECEIPT"
+      }
+    ]
+  },
+  "X51005746204.jpg": {
+    "total": 308.7,
+    "champs": {
+      "menu": [
+        {
+          "nm": "BEMED (SP) SDM. BHD.",
+          "unitprice": [
+            {
+              "price": "06:27:41",
+              "nm": "CASH RECEIPT",
+              "num": "CB# : 236100411023"
+            },
+            {
+              "nm": "Cashier: mimie 0",
+              "num": "@ R"
+            }
+          ],
+          "cnt": "1",
+          "price": "143.70"
+        },
+        {
+          "nm": "ALPHA LipID LIFE LINE",
+          "num": "184810",
+          "unitprice": "165.00",
+          "cnt": "2",
+          "price": "165.00"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "308.70",
+        "discount_price": "0.00",
+        "service_price": "0.00",
+        "tax_price": "308.70",
+        "etc": [
+          "308.70",
+          "308.70"
+        ]
+      },
+      "total": {
+        "total_price": "308.70",
+        "total_etc": "(MYR)<s_nm> GR 291.23",
+        "emoneyprice": "17.47",
+        "menutype_cnt": "308.70",
+        "menuqty_cnt": "1,546"
+      }
+    }
+  },
+  "X51005746207.jpg": {
+    "total": 12.54,
+    "champs": {
+      "menu": [
+        {
+          "nm": "SUPER SEVEN CASH & CARRY SDN BHD",
+          "price": [
+            "Rp.",
+            "<s_nm> TEL : 03-78590864"
+          ]
+        },
+        {
+          "nm": "FAX : 03-78590864",
+          "num": "GST ID : 0006390908688",
+          "price": "P"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": [
+          {
+            "price": "Rp. 002"
+          },
+          {
+            "nm": "Mrs. ONG GUAT CHYE",
+            "price": "11:25:07 AM"
+          },
+          {
+            "nm": "FRUIT (FP) @2.99",
+            "num": "41595",
+            "price": {
+              "unitprice": "@2.00",
+              "cnt": "*]"
+            }
+          },
+          {
+            "nm": {
+              "cnt": "*]"
+            },
+            "num": [
+              {
+                "unitprice": "@3.80",
+                "cnt": "*]",
+                "price": "3.80 SR"
+              },
+              {
+                "nm": "KIMBALL TOMATO PUEE 430G",
+                "unitprice": "@3.80",
+                "cnt": "*]",
+                "price": {
+                  "cnt": "*]"
+                }
+              },
+              {
+                "nm": "URO MASHROW 45G",
+                "unitprice": "@2.80",
+                "cnt": "*]",
+                "price": "2.80 SR"
+              },
+              {
+                "nm": "95552750563",
+                "unitprice": "@2.90",
+                "cnt": "*]",
+                "price": "2.90 SR"
+              }
+            ],
+            "cnt": "6",
+            "price": "RM18.29"
+          }
+        ],
+        "tax_price": "0.76",
+        "etc": [
+          "0.00",
+          "RM18.30"
+        ]
+      },
+      "total": {
+        "total_price": "12.54",
+        "total_etc": "0.00"
+      }
+    }
+  },
+  "X51005757292.jpg": {
+    "total": 43.4,
+    "champs": {
+      "menu": [
+        {
+          "nm": "MR. D.I.Y. (M) SDN BHD",
+          "num": "(CO.REG : 860671-D)",
+          "price": "LOT 1851-A & 1851-B, JALAN KPB 6,"
+        },
+        {
+          "nm": "KAWASAN PERINDUSTRIAN BALAKONG,",
+          "price": {
+            "nm": "(IOI PUCHONG)",
+            "num": "-TAX INVOICE-"
+          }
+        },
+        {
+          "nm": "Item(s)",
+          "num": "9690059",
+          "price": ": 2",
+          "unitprice": "3.30",
+          "cnt": "2 x"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "RM 6.60"
+      },
+      "total": {
+        "total_price": "RM 43.40",
+        "total_etc": "0.37"
+      }
+    }
+  },
+  "X51005764031.jpg": {
+    "total": null,
+    "champs": {
+      "menu": [
+        {
+          "nm": "SUPER SEVEN CASH & CARRY SON 3HD",
+          "num": "(590150-A)"
+        },
+        {
+          "nm": "TEL : 03-7859086",
+          "num": "FAX : 03-78590864",
+          "price": "---"
+        },
+        {
+          "price": "---"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": [
+          {
+            "nm": "TAX INVOICE",
+            "num": "Customer : [7853745]",
+            "price": "---"
+          },
+          {
+            "nm": "Mrs. ONG GUAT CHYE",
+            "price": "09: 52:50 AM"
+          },
+          {
+            "nm": "LADY CHOICE 3L TARTAR SAUC",
+            "num": [
+              {
+                "cnt": "3",
+                "price": "35.50"
+              },
+              {
+                "nm": "SAYUR RM01.00",
+                "unitprice": "@1.20",
+                "cnt": "*2"
+              }
+            ],
+            "unitprice": "@1.20",
+            "cnt": "*3",
+            "price": {
+              "num": {
+                "unitprice": "@1.20",
+                "cnt": "42129"
+              }
+            }
+          }
+        ],
+        "tax_price": "2.01",
+        "etc": "RM42.10"
+      },
+      "total_price": "6.60"
+    }
+  },
+  "X51006008105.jpg": {
+    "total": 65.1,
+    "champs": {
+      "menu": [
+        {
+          "nm": "AEON CO. (M) BHD (126926-H)",
+          "unitprice": "(126926-H)",
+          "cnt": {
+            "unitprice": "61486"
+          },
+          "price": "(126926-H)"
+        },
+        {
+          "nm": "SHOPPING HOURS",
+          "unitprice": "2200",
+          "cnt": {
+            "unitprice": "2300"
+          },
+          "price": "5.90SR"
+        },
+        {
+          "nm": "DECORATIVE WOOD",
+          "unitprice": "000006146818",
+          "cnt": "10x",
+          "price": "59.000SR"
+        },
+        {
+          "nm": "APON-93",
+          "unitprice": "@5.90",
+          "cnt": "1x",
+          "price": "0.20SR"
+        },
+        {
+          "nm": "PLASTICS BAG",
+          "unitprice": "@0000188854",
+          "cnt": "1x",
+          "price": "65.10"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "65.10"
+      },
+      "total": [
+        {
+          "total_price": "65.10",
+          "cashprice": "65.10",
+          "changeprice": "70.10",
+          "creditcardprice": "31.46",
+          "price": "5.00"
+        },
+        {
+          "price": "5.00"
+        },
+        {
+          "discount_price": "61.46",
+          "tax_price": "302932",
+          "etc": "61.46",
+          "total_price": "5130 002",
+          "creditcardprice": "5130292"
+        }
+      ]
+    }
+  },
+  "X51006008206.jpg": {
+    "total": null,
+    "champs": {
+      "menu": [
+        {
+          "nm": "Burger King",
+          "price": "Building"
+        },
+        {
+          "nm": "Kuala Lumpur International Airport",
+          "num": "Dewina Host Sdn Bhd (434286-P)",
+          "price": "(438236-P)"
+        },
+        {
+          "nm": "Tax Invoice: 001-731709",
+          "num": "Date: 2018/193/25",
+          "price": "RM40.60",
+          "unitprice": "23: 38: 45",
+          "cnt": "4"
+        },
+        {
+          "nm": "Ice Lemon Tea(L)",
+          "unitprice": "RM12.80",
+          "cnt": "2"
+        },
+        {
+          "nm": "Coke (L)",
+          "cnt": "1",
+          "price": "RM5.30"
+        },
+        {
+          "nm": "RM5.20",
+          "price": "RM5.20"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "731709",
+        "discount_price": "[1]",
+        "service_price": "RM70.00",
+        "tax_price": "RM6.10",
+        "num": "001-731709",
+        "price": "[1]"
+      },
+      "total": {
+        "total_price": "23:39:28"
+      }
+    }
+  },
+  "X51006556827.jpg": {
+    "total": 53.96,
+    "champs": {
+      "menu": {
+        "nm": "GARDENIA BAKERIES (KL) SDN BHD (139386 X)",
+        "unitprice": "400,000魚bha Alam, Selangor.",
+        "cnt": {
+          "nm": "Tel: 03. 55423228",
+          "unitprice": "000381399040"
+        },
+        "discountprice": "55423213",
+        "price": "(139386 X)"
+      },
+      "sub_total": {
+        "subtotal_price": "35.62",
+        "tax_price": "18.34",
+        "etc": "35.96"
+      },
+      "total": {
+        "total_price": "53.96",
+        "emoneyprice": "67,000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  "X51006556851.jpg": {
+    "total": 3.21,
+    "champs": {
+      "menu": [
+        {
+          "nm": "GARDENIA BAKERIES (KLLSDN BHD (139386 X)",
+          "unitprice": "Jalan Pelabur 23/1,",
+          "cnt": {
+            "unitprice": "(11900)",
+            "nm": "NAKASSAR FRESH MARKET SON BHD"
+          },
+          "price": "11:58"
+        },
+        {
+          "nm": "U.P Iss Exc D Sale Amt (RM)",
+          "cnt": "2.13",
+          "price": "10.65"
+        },
+        {
+          "nm": "WHOL EMEAL",
+          "unitprice": "0",
+          "cnt": "2.78",
+          "price": "28.09"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "13.80",
+        "tax_price": "13.80",
+        "etc": "0 0 14.40"
+      },
+      "total": [
+        {
+          "total_price": "3.21",
+          "sub_total": {
+            "subtotal_price": "28.09",
+            "tax_price": "84.78",
+            "etc": "84.78"
+          },
+          "creditcardprice": "adjustments produces",
+          "nm": "The recipient of Gandenia's products",
+          "price": "1S"
+        },
+        {
+          "nm": "to make necessary adjustments to",
+          "price": "adjustments to"
+        },
+        {
+          "nm": "input tax cloims, on the basic of the",
+          "unitprice": "this Tox Invoice /"
+        }
+      ]
+    }
+  },
+  "X51006619346.jpg": {
+    "total": 5.48,
+    "champs": {
+      "menu": [
+        {
+          "nm": "MK. D.I.Y. (M) SDN BHD",
+          "num": "Co-REG:880671-0",
+          "price": {
+            "unitprice": "1851-A. JALAN KPR 6,",
+            "cnt": {
+              "num": "- TAX INVOICE-",
+              "unitprice": "32.00"
+            }
+          }
+        },
+        {
+          "nm": "TOILET PAPER HOLDER BMJ-2503#",
+          "num": "UJ41/2/3/4 - 24",
+          "price": "*S"
+        },
+        {
+          "nm": {
+            "unitprice": "17.50",
+            "cnt": "1 X",
+            "price": "17.50"
+          },
+          "price": "9033806"
+        },
+        {
+          "nm": "MAGIC SEALER 6PC",
+          "unitprice": "7.50",
+          "cnt": "1 X",
+          "price": "7.50"
+        },
+        {
+          "nm": "VA22 - 12/144",
+          "num": "9555797770007",
+          "unitprice": "7.90",
+          "cnt": "1 X",
+          "price": "7.90"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Qty(s) : 5",
+        "discount_price": "96.90",
+        "tax_price": "96.90",
+        "etc": "(VISA)"
+      },
+      "total": {
+        "total_price": "RM 5.48",
+        "num": "18-04-16",
+        "price": "R000596811",
+        "nm": "OPERATUR SLC - MAGESHARY",
+        "menuqty_cnt": "3"
+      }
+    }
+  },
+  "X51006828199.jpg": {
+    "total": null,
+    "champs": {
+      "menu": [
+        {
+          "nm": "Pu Tien (M) SDN BHD",
+          "num": "(894015P)",
+          "price": "(8940125)"
+        },
+        {
+          "nm": "Lot 2-25, Sunny Velocity Mali",
+          "price": "Rp. Lunpur"
+        },
+        {
+          "price": "GST ID :001010892800"
+        }
+      ],
+      "sub_total": {
+        "discount_price": "12:42"
+      },
+      "total": {
+        "total_price": "12/10/2017",
+        "creditcardprice": "Trans.#: 6185",
+        "menuqty_cnt": "12"
+      }
+    }
+  },
+  "X51007231274.jpg": {
+    "total": null,
+    "champs": {
+      "menu": [
+        {
+          "nm": "UNIHAKAKAN TERNATICNAL SON BHO",
+          "unitprice": "02.028.028",
+          "cnt": {
+            "unitprice": "67.028"
+          },
+          "price": "A0500"
+        },
+        {
+          "nm": "Tanpol Lazio Lufthavn BhunJchor",
+          "cnt": "3,008",
+          "price": "A0500"
+        },
+        {
+          "nm": "SRIO",
+          "cnt": "1",
+          "price": "S.50"
+        },
+        {
+          "nm": "SRIO",
+          "cnt": "2",
+          "price": "S.80"
+        },
+        {
+          "nm": [
+            {
+              "cnt": "2",
+              "price": "$.30"
+            },
+            {
+              "cnt": "3,00",
+              "price": "Amount"
+            }
+          ],
+          "unitprice": "$0,00",
+          "cnt": "3,00",
+          "price": "$0,00"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "5,80",
+        "tax_price": "0.61"
+      },
+      "total_price": "5,00",
+      "tax_price": "(除了)",
+      "total_etc": "offrescooki"
+    }
+  },
+  "X51007231372.jpg": {
+    "total": 38.35,
+    "champs": {
+      "menu": [
+        {
+          "nm": "Global Food Empire Soh Abd",
+          "unitprice": "A05D2",
+          "cnt": "1",
+          "price": "A05D2"
+        },
+        {
+          "nm": "Leom Restaurant"
+        },
+        {
+          "nm": "No. 27, Jolan Auch Height 8/4,",
+          "unitprice": "8100",
+          "cnt": "8100",
+          "price": "814."
+        },
+        {
+          "nm": "Tables Johar Baruc",
+          "unitprice": "636",
+          "cnt": "811",
+          "price": "816"
+        },
+        {
+          "nm": [
+            "ST NO 001752時間",
+            "<s_nm> Current Tax Invoice"
+          ],
+          "unitprice": "806-26",
+          "cnt": "2",
+          "price": "8026"
+        },
+        {
+          "nm": {
+            "cnt": "8",
+            "price": "5026"
+          },
+          "unitprice": "836",
+          "cnt": "8",
+          "price": "80"
+        },
+        {
+          "nm": "Table: 5",
+          "unitprice": "5",
+          "cnt": [
+            {
+              "price": "Rp. Description"
+            },
+            {
+              "nm": "No Descriptic",
+              "unitprice": "6,80"
+            }
+          ],
+          "price": "6.80"
+        },
+        {
+          "nm": "Green Apple Juice (S)",
+          "unitprice": "6,80",
+          "cnt": "1",
+          "price": "6.80"
+        },
+        {
+          "nm": "100塭 & Cheese Grilled",
+          "unitprice": "16,80",
+          "cnt": "1"
+        },
+        {
+          "nm": "#F. Macaron Bolgonese",
+          "unitprice": "16.80",
+          "cnt": {
+            "unitprice": "9,80"
+          },
+          "price": "9.80"
+        },
+        {
+          "nm": "250是 Hee Kaak",
+          "unitprice": "2.80",
+          "cnt": "1",
+          "price": "2.80"
+        },
+        {
+          "nm": "*Iceo Leom Tea (S)",
+          "unitprice": "58,20",
+          "cnt": "(3)",
+          "price": "38.20"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "-0.02",
+        "discount_price": "2.17",
+        "tax_price": "-0.02"
+      },
+      "total": {
+        "total_price": "38.35",
+        "creditcardprice": "28.35"
+      }
+    }
+  },
+  "X51007339638.jpg": {
+    "total": 28.0,
+    "champs": {
+      "menu": [
+        {
+          "nm": "AIK HUAT HARDWARL",
+          "price": {
+            "nm": "ALAM) SUN BHD"
+          }
+        },
+        {
+          "nm": "NO. 17G, JALAN SEITA INAH",
+          "unitprice": [
+            {
+              "nm": "SEASYEN U13, 40170 SHAM-ALAM,"
+            },
+            {
+              "nm": "SEASYEN U13, 40170 SHAM-ALAM,",
+              "price": "15:53:00"
+            },
+            {
+              "nm": "SALESPERSON : AHO19",
+              "price": "(XM)"
+            }
+          ],
+          "cnt": "1",
+          "price": "28,00"
+        },
+        {
+          "nm": "MILUX M268 GAS REGULATOR H/D",
+          "price": "1"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "28,00",
+        "discount_price": "0.00"
+      },
+      "total": {
+        "total_price": "28.000",
+        "cashprice": "40.00",
+        "changeprice": "12.00",
+        "creditcardprice": "28.00",
+        "num": [
+          {
+            "price": "0.00"
+          },
+          {
+            "nm": "CASH",
+            "price": "40.00"
+          },
+          {
+            "nm": "*GST @ 6% INCLUDED IN TOTAL"
+          }
+        ],
+        "unitprice": "1.58",
+        "cnt": "1.58",
+        "price": "1.58",
+        "nm": "WHITHINE FROM TEANACTION"
+      }
+    }
+  },
+  "X51007391390.jpg": {
+    "total": null,
+    "champs": [
+      {
+        "nm": "Super Ninety Nine Sdn.Bhd.。(619657-U)",
+        "num": "No.3343, Ground Floor, Jalan 18/32,",
+        "unitprice": {
+          "num": "43300"
+        },
+        "price": "18/32,"
+      },
+      {
+        "nm": "Bll No : SD-12668",
+        "menuqty_cnt": "123"
+      }
+    ]
+  },
+  "X51007846268.jpg": {
+    "total": null,
+    "champs": [
+      {
+        "menu": [
+          {
+            "nm": "UNHANGKANTERNATIONAL SDN BHD",
+            "num": "Ao6004",
+            "unitprice": "(87584–0)",
+            "cnt": "3",
+            "price": "Ao6004"
+          },
+          {
+            "nm": "Tanque队 TAXIVOICE",
+            "num": {
+              "nm": "Tanque队1200停止Bav.Juchor"
+            },
+            "unitprice": "OR1800022攔13836",
+            "cnt": "3",
+            "price": "Ao6004"
+          },
+          {
+            "nm": "SHR Termoy",
+            "num": "RM 1.88",
+            "unitprice": "Oyam RM 1.88",
+            "cnt": "3",
+            "price": "RM 1.88"
+          },
+          {
+            "nm": "SR 100100000ユー宝",
+            "num": "RM 1.15",
+            "unitprice": "RM 1.85",
+            "cnt": "3",
+            "price": "RM 1.85"
+          },
+          {
+            "nm": "SR 1001000ユー宝",
+            "num": "RM 2.83",
+            "unitprice": "RM 1.85",
+            "cnt": "3",
+            "price": "RM 1.50"
+          },
+          {
+            "unitprice": "R41 1.50",
+            "cnt": "1",
+            "price": "RM 1.50"
+          }
+        ],
+        "cnt": "3",
+        "price": "8.00"
+      },
+      {
+        "nm": "Running* -R00.03",
+        "num": "Nut.Teat. RM10.36",
+        "price": "8.00"
+      },
+      {
+        "nm": "CASH",
+        "num": "RM10.35",
+        "price": "RW0.00"
+      },
+      {
+        "nm": {
+          "cnt": "10*9",
+          "price": "0.00"
+        }
+      }
+    ]
+  },
+  "X51007846396.jpg": {
+    "total": null,
+    "champs": {
+      "menu": {
+        "nm": "Gerbang Alar Festaurants San Bhd",
+        "num": "A06/01",
+        "price": {
+          "nm": "Licensee of McDonald's"
+        }
+      },
+      "sub_total": [
+        {
+          "subtotal_price": [
+            {
+              "num": "Selangor",
+              "price": "064064)"
+            },
+            {
+              "nm": "McDonald's Muttara Rint OT (X309)",
+              "num": "Tel. No. 07-542-67",
+              "price": "07-542-07"
+            }
+          ],
+          "price": "IN#:05"
+        },
+        {
+          "nm": "#37 -폰6 #1 -氣06/2018",
+          "cnt": "1",
+          "price": "7.35",
+          "subtotal_price": "7.35",
+          "discount_price": "7.35",
+          "service_price": "20.00",
+          "tax_price": "12.65"
+        }
+      ],
+      "total": {
+        "total_price": "400",
+        "creditcardprice": "1300-13-1200"
+      }
+    }
+  },
+  "X51008030563.jpg": {
+    "total": 6.0,
+    "champs": {
+      "menu": [
+        {
+          "nm": "RESTORAN WAN SHENG",
+          "num": "002043319-W"
+        },
+        {
+          "nm": "No. 2, Jalan Temenggung",
+          "price": "19/9,"
+        },
+        {
+          "nm": "GST REG NO:",
+          "num": "001335787520",
+          "price": "GST"
+        }
+      ],
+      "sub_total": [
+        {
+          "subtotal_price": "Invoice",
+          "price": "Thandar"
+        },
+        {
+          "nm": "Date : 02-04-2018 19: 30: 26",
+          "unitprice": "2.80",
+          "cnt": "2 x",
+          "price": "5.60 SR"
+        },
+        {
+          "nm": "Take Away",
+          "unitprice": "0.20",
+          "cnt": "2 x",
+          "price": "0.40 SR",
+          "subtotal_price": "0.34",
+          "discount_price": "6.00"
+        }
+      ],
+      "total": {
+        "total_price": "6.00",
+        "cashprice": "6.00",
+        "changeprice": "0.34",
+        "creditcardprice": "5.66",
+        "menuqty_cnt": "4"
+      }
+    }
+  },
+  "X51009568881.jpg": {
+    "total": 0.59,
+    "champs": {
+      "menu": [
+        {
+          "nm": "HON HWA HARDWARE TRADING",
+          "unitprice": "001055194X",
+          "cnt": "3",
+          "price": "TRADING"
+        },
+        {
+          "nm": "NO 37, JALAN MANIS 7, TAMAN SEGAR,",
+          "cnt": "3",
+          "price": "2672"
+        },
+        {
+          "nm": "GST Reg: 001125220352",
+          "unitprice": "INVOICE",
+          "cnt": {
+            "unitprice": "21/09/2017"
+          },
+          "price": "5.40 SR"
+        },
+        {
+          "nm": "ALUMINUM ROD",
+          "unitprice": "6.00",
+          "cnt": "5",
+          "price": "5.00 SR"
+        },
+        {
+          "nm": "PVC WALLPLUG",
+          "unitprice": "(50PCS)",
+          "cnt": "5",
+          "price": "5.00 SR"
+        },
+        {
+          "nm": "5.9 Type: 2",
+          "unitprice": "Total",
+          "discountprice": "0.00",
+          "price": "0.00"
+        },
+        {
+          "nm": "Rounding Adj",
+          "unitprice": "0.00",
+          "cnt": "3",
+          "price": "10.40"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "10.40",
+        "discount_price": "10.40",
+        "service_price": "10.40",
+        "tax_price": "9.81"
+      },
+      "total": {
+        "total_price": "0.59",
+        "cashprice": "10.40",
+        "changeprice": "again !!",
+        "menuqty_cnt": "1 &"
+      }
+    }
+  }
+}
