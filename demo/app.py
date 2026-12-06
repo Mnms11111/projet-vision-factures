@@ -13,6 +13,8 @@ from chaine import RACINE, MOTIF_MONTANT, lire_image, traiter_recu
 # pour la lancer, depuis le dossier du projet: streamlit run demo/app.py
 
 st.set_page_config(page_title="Lecture automatique de factures", layout="wide")
+# titre et sous-titres en bleu
+st.markdown("<style>h1, h2, h3 {color: #0F4290 !important;}</style>", unsafe_allow_html=True)
 
 DOSSIER = Path(__file__).resolve().parent
 DOSSIER_SROIE = RACINE / "data" / "sroie" / "SROIE2019" / "test" / "img"
