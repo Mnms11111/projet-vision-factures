@@ -2,7 +2,9 @@
 
 Projet de fin d'études, Ingé3 IA, ESME Sudria (2026-2027)
 
-Maëlys Bouazza et Marie-Noëlle Anton-Geoffry, encadrées par Wajd Meskini
+Maëlys Bouazza et Marie-Noëlle Anton-Geoffry
+
+Encadrant: Wajd Meskini
 
 ## Le projet
 
